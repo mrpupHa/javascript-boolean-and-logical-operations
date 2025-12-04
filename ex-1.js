@@ -1,8 +1,6 @@
-let isOver18;
-let hasCriminalBlacklist;
+let isOver18 = false;
+let hasCriminalBlacklist = false;
 
-let isAllow;
+let isAllow = isOver18 && !hasCriminalBlacklist;
 
-// Start coding here
-
-console.log(isAllow);
+console.log(isAllow); // false
